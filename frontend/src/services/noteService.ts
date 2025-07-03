@@ -1,5 +1,5 @@
 import { Note, NoteReqDTO } from "../models/Note";
-import { getAuthHeaders } from "./authService"; // ✅ Importa correctamente
+import { getAuthHeaders } from "./authService";
 
 const API_URL = "http://localhost:8080";
 

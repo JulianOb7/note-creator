@@ -27,7 +27,7 @@ const EditNoteForm: React.FC<EditNoteFormProps> = ({
         setTitle(note.title);
         setContent(note.content || "");
         setCategoryId(note.category.id);
-        setArchived(note.archived); // Mantiene el estado original
+        setArchived(note.archived);
       }
       const categoriesData = await getCategories();
       setCategories(categoriesData);
