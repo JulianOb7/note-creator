@@ -6,7 +6,7 @@ services:
     container_name: note_app
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: "yes"
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
       MYSQL_DATABASE: note_creator_db_v2
     ports:
       - "3308:3306"

@@ -16,7 +16,7 @@ Git version 2.47.1
 vite 6.2.1
 
 1.Clone App
-git clone git@github.com:hirelens-challenges/sanchezbeltran- 487e52.git
+git clone git@github.com:hirelens-challenges/SanchezBeltran-53df9d.git
 
 2.cd backend
 mvn spring-boot:run
