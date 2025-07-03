@@ -22,7 +22,6 @@ git clone git@github.com:hirelens-challenges/SanchezBeltran-53df9d.git
 mvn spring-boot:run
 
 2.Go to root folder and run bash init.sh
-Open the init.sh file
 
 3.That's all!
 You can test the app by going to http://localhost:5173/
